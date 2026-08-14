@@ -9,4 +9,6 @@ print("numpy :", np.__version__)
 print("pandas :", pd.__version__)
 print("matplotlib:", matplotlib.__version__)
 print("EDA LAB")
-print("DOB=24/08/2008")
+print("hello")
+
+
