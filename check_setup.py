@@ -10,5 +10,4 @@ print("pandas :", pd.__version__)
 print("matplotlib:", matplotlib.__version__)
 print("EDA LAB")
 print("hello")
-
-
+print("DOB=24/08/2008")
